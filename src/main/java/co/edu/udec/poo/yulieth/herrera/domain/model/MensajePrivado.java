@@ -66,8 +66,4 @@ public class MensajePrivado {
     public Usuario getDestinatario() {
         return destinatario;
     }
-
-    public void setDestinatario(Usuario destinatario) {
-        this.destinatario = destinatario;
-    }
 }
